@@ -14,9 +14,9 @@ I'm also a capsuleer in [EVE Online](https://www.eveonline.com)!
 Check my repositories to find applications for the New Eden!
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake-dark.svg?palette=github-dark" />
-  <img alt="github-snake" src="assets/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Embers-of-the-Fire/Embers-of-the-Fire/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Embers-of-the-Fire/Embers-of-the-Fire/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Embers-of-the-Fire/Embers-of-the-Fire/output/github-contribution-grid-snake.svg" />
 </picture>
 <img src="https://wakatime.com/share/@26baa5fb-b425-4328-aa2e-03ce47f8b4c2/1e0f84e3-cf62-420f-8351-c7ed7c0a1c34.svg" />
 
@@ -31,7 +31,7 @@ I'm also dedicated to utility software developing and partially tooling UI/UX, a
 
 I have been using multi-language monorepo for long
 and I'm trying to build a cross-language cross-tech-basis
-flexible build utility and scaffold!  
+fbash .github/scripts/run-lint-format.sh "$@"lexible build utility and scaffold!  
 If you are interested in building infrastructure,
 contact me as I'm willing to share and talk about my experiences.
 
